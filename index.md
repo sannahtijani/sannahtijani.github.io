@@ -17,7 +17,12 @@ More specifically, I focus on the market for sex work. I study how gender inequa
 ## Work in Progress
 
 
-Exploiting Inequalities: The Gender Pay Gap's Role in the Sex Work Market
+**Outside Options: Women's Work and the US Sex Market**
+
+<details>
+<summary>Abstract</summary>
+<p>Does the gender composition of local employment shape the commercial sex market, and does it shape every segment in the same way? Using a new panel of US cities from 1998 to 2024, I observe three segments: independent escorts advertised online, massage parlours listed on a review platform, and women arrested for prostitution. I combine a standard shift-share labour-demand instrument with a gender instrument that predicts changes in women's employment relative to men's from cities' baseline industry mix. Massage parlours respond to the level of local employment but not to its gender composition. Escorts and arrests respond to the gender composition in opposite directions: when employment shifts towards women, entry into escort work falls by about a third, while arrests of women rise. Better labour-market opportunities for women thus reduce entry at the upper end of the market but not in street-based sex work.</p>
+</details>
 
 **Could Sex Work Be Legal? Facts and Stigma** (with [F. Braccioli](https://federicabraccioli.github.io/research/))
 
@@ -26,9 +31,11 @@ Exploiting Inequalities: The Gender Pay Gap's Role in the Sex Work Market
 <p>We study preferences over sex-work regulation using a pre-registered survey experiment with approximately 6,000 U.S. respondents. We first document four new descriptive facts: 1. preferences are not polarized between prohibition and full legalization, respondents favor intermediate regimes; 2. public support for legalizing the market is underestimated; 3. factual, social and moral beliefs correlate with legal status preferences. We expose respondents to research-based information about decriminalization or to narratives designed to alter stigma toward sex workers. Information reduces support for criminalization more consistently than the destigmatizing narrative. The two targeted components nevertheless interact: information improves factual knowledge and reduces stigma, while the destigmatizing narrative reduces all four dimensions of stigma and produces a smaller improvement in knowledge. Neither intervention changes second-order beliefs about public support.</p>
 </details>
 
-Trauma and Risk: The Hidden Cost of Sexual Violence (with [M. Heinze](https://maxheinze.eu/) & [S. Heß](https://hesss.org/) )
+**Trauma and Risk: The Hidden Cost of Sexual Violence** (with [M. Heinze](https://maxheinze.eu/) & [S. Heß](https://hesss.org/))<br>
+Documents whether sexual victimization is associated with later risky sexual behavior in Sub-Saharan Africa.
 
-Fact-checking Online and Offline (with [C. Louis-Sidois](https://sites.google.com/view/charleslouis-sidois/research?authuser=0))
+**Fact-checking Online and Offline** (with [C. Louis-Sidois](https://sites.google.com/view/charleslouis-sidois/research?authuser=0))<br>
+Investigates new dimensions of political bias among French fact-checkers.
 
 
 # Teaching
@@ -39,8 +46,10 @@ Fact-checking Online and Offline (with [C. Louis-Sidois](https://sites.google.co
 * Microecononomics (B.Sc.) · [View Syllabus](https://vvz.wu.ac.at/cgi-bin/vvz.pl?C=L;I=6359;LV=3;L2=S;L3=S;U=H;S=25S;LANG=EN)
 
 
-#  What's Next: 
-October 2026: I will be visiting the Independent Research Group “Behavioral Economics of Crime and Conflict” at the Max Planck Institute for the Study of Crime, Security and Law.
+# What's Next
+
+* **January 2027:** 5th Italian Workshop on the Health Economics of Risky Health Behavior
+* **February 2027:** 10th Australian Gender Economics Workshop
 
 #  Random fact:
 I pass my free time rescuing books trapped in bookstores. 
