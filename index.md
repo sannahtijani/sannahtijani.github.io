@@ -15,14 +15,16 @@ More specifically, I focus on the market for sex work. I study how gender inequa
 #  Research
 
 ## Work in Progress
+
+
+Exploiting Inequalities: The Gender Pay Gap's Role in the Sex Work Market
+
 **Could Sex Work Be Legal? Facts and Stigma** (with [F. Braccioli](https://federicabraccioli.github.io/research/))
 
 <details>
 <summary>Abstract</summary>
 <p>We study preferences over sex-work regulation using a pre-registered survey experiment with approximately 6,000 U.S. respondents. We first document four new descriptive facts: 1. preferences are not polarized between prohibition and full legalization, respondents favor intermediate regimes; 2. public support for legalizing the market is underestimated; 3. factual, social and moral beliefs correlate with legal status preferences. We expose respondents to research-based information about decriminalization or to narratives designed to alter stigma toward sex workers. Information reduces support for criminalization more consistently than the destigmatizing narrative. The two targeted components nevertheless interact: information improves factual knowledge and reduces stigma, while the destigmatizing narrative reduces all four dimensions of stigma and produces a smaller improvement in knowledge. Neither intervention changes second-order beliefs about public support.</p>
 </details>
-
-Exploiting Inequalities: The Gender Pay Gap's Role in the Sex Work Market
 
 Trauma and Risk: The Hidden Cost of Sexual Violence (with [M. Heinze](https://maxheinze.eu/) & [S. Heß](https://hesss.org/) )
 
